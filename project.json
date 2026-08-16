@@ -1,0 +1,17 @@
+{
+  "number": 198,
+  "name": "cpp-kernel-optimizer",
+  "title": "CPP Kernel Optimizer",
+  "niche": "image convolution performance comparison",
+  "target_user": "computer vision learners",
+  "primary_skill": "C++ optimization",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "cpp",
+  "kind": "cpp",
+  "workflow": "choose a better allocation or sequence under constraints for image convolution performance comparison.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain cpp-kernel addresses image convolution performance comparison; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 20,
+  "workflow_index": 8
+}
